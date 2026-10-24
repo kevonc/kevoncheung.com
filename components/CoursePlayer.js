@@ -119,7 +119,12 @@ export function CourseModulePanel({ course, lesson }) {
         <LessonList course={course} lesson={lesson} done={done} hideDone={hideDone} />
       </aside>
 
-      <details className="article-dropdown">
+      <details
+        className="article-dropdown"
+        onClick={(event) => {
+          if (event.target.closest('a')) event.currentTarget.open = false
+        }}
+      >
         <summary>
           <span>Lessons in {course.title}</span>
           <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -187,15 +192,6 @@ export default function CoursePlayer({ course, lesson, next }) {
           </Link>
         )}
       </div>
-
-      <a
-        className="course-youtube-link"
-        href={`https://www.youtube.com/watch?v=${lesson.youtubeId}`}
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Watch on YouTube
-      </a>
 
       {notes && (
         <section className="course-notes" aria-labelledby="course-notes-heading">
