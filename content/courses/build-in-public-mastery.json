@@ -3,7 +3,7 @@
   "title": "Build in Public Mastery",
   "description": "Show your work, tell better stories, and grow an audience by building in public. This course made $150,000 USD in sales, now free for everyone.",
   "pitch": {
-    "lede": "If you give people a way to follow your journey, they will. This is the course for showing your work, telling better stories, and growing an audience in public.",
+    "lede": "If you give people a way to follow your journey, they will.",
     "pains": [
       "You know who you are in real life, and you don't know how to show it online.",
       "Coming up with something new to share is a grind.",
@@ -22,17 +22,38 @@
       {
         "quote": "I always thought I wasn't good enough. That was the #1 reason I built most things in private. Now I'm a confident creator putting my thoughts out there.",
         "name": "Jannis Fedoruk-Betschki",
-        "detail": "Austria · Web designer and creator"
+        "detail": "Austria · Web designer and creator",
+        "image": "/images/courses/build-in-public-mastery/Jannis.png"
       },
       {
         "quote": "I felt like I couldn't compete with the sea of experts on social media. Now I'm not afraid to post my experiments online. I can be myself, and people still support me.",
         "name": "Javier Luis Gomez",
-        "detail": "Philippines · Health coach"
+        "detail": "Philippines · Health coach",
+        "image": "/images/courses/build-in-public-mastery/Javier.jpeg"
       },
       {
         "quote": "I don't think things have to be that linear. It's more like building relationships, and then some things come out of that. I definitely got signups because of being more public.",
         "name": "Cathy Raffaele",
-        "detail": "Australia · Educator"
+        "detail": "Australia · Educator",
+        "image": "/images/courses/build-in-public-mastery/Cathy.jpeg"
+      },
+      {
+        "quote": "The thought of being so transparent just felt really overwhelming. My favorite part of being in the program was the different frameworks and tools that Kevon uses to Build in Public. Kevon is awesome. Good person and great heart. He'll gently guide you but also push you a little bit.",
+        "name": "Melvin Varghese, PhD",
+        "detail": "United States · Psychologist & Podcaster & Creator",
+        "image": "/images/courses/build-in-public-mastery/Melvin.jpeg"
+      },
+      {
+        "quote": "You know, honestly, Kevon, part of my favorite part of the class is the energy that you bring to this. It's friendly and professional. You're actually an excellent example of a kind of personality on a social media channel who is accessible, who plans very well, and who models the kinds of things that you're talking about.",
+        "name": "Marko Schmitt",
+        "detail": "United States · Coach & Ex-CEO",
+        "image": "/images/courses/build-in-public-mastery/Marko.jpeg"
+      },
+      {
+        "quote": "I feel like the office hours and the access to Kevon is like having a personal coach. Whenever I have a question, Kevon gives the most thoughtful answers and he gives answers from a very holistic point of view, things I would not have even expected. He doesn't just answer that question at a surface literal level, but he understands what the core essence of it is.",
+        "name": "Jenny Messerle",
+        "detail": "United States · Artist & Creator",
+        "image": "/images/courses/build-in-public-mastery/Jenny.png"
       }
     ]
   },

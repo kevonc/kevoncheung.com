@@ -22,7 +22,6 @@ export default function CourseCover({ course }) {
   return (
     <article className="course-cover">
       <header className="course-cover-hero">
-        <p className="course-module-label">Course</p>
         <h1>{course.title}</h1>
         <p className="course-cover-lede">{pitch.lede}</p>
         <Link href={startHref} className="course-nav-button course-nav-button-next">
@@ -37,7 +36,7 @@ export default function CourseCover({ course }) {
       </section>
 
       <section className="course-cover-section">
-        <p className="course-cover-kicker">The course</p>
+        <p className="course-cover-kicker">100x your leverage the easy way</p>
         <h2>What this course will help you do</h2>
         <PointList items={pitch.outcomes} />
       </section>
@@ -50,8 +49,11 @@ export default function CourseCover({ course }) {
             <blockquote className="course-quote" key={item.name}>
               <p>{item.quote}</p>
               <footer>
-                <cite>{item.name}</cite>
-                <span>{item.detail}</span>
+                {item.image && <img src={item.image} alt="" />}
+                <span className="course-quote-person">
+                  <cite>{item.name}</cite>
+                  <span>{item.detail}</span>
+                </span>
               </footer>
             </blockquote>
           ))}

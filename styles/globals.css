@@ -876,7 +876,6 @@ summary {
 }
 
 .course-cover-hero h1 {
-  max-width: 14ch;
   margin-bottom: 0.85rem;
   font-size: 3rem;
   line-height: 1.05;
@@ -974,10 +973,24 @@ summary {
 
 .course-quote footer {
   display: flex;
-  flex-direction: column;
-  gap: 0.1rem;
+  align-items: center;
+  gap: 0.85rem;
   color: #6b7280;
   font-size: 0.9rem;
+}
+
+.course-quote footer img {
+  width: 3.25rem;
+  height: 3.25rem;
+  flex-shrink: 0;
+  border-radius: 999px;
+  object-fit: cover;
+}
+
+.course-quote-person {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
 }
 
 .course-quote cite {

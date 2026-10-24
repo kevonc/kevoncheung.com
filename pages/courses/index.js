@@ -23,9 +23,6 @@ export default function Courses({ courses }) {
       <div className="max-w-3xl mx-auto">
         <header className="articles-hero">
           <h1>Courses</h1>
-          <p className="articles-intro">
-            Watch a course here, one lesson at a time.
-          </p>
         </header>
         <div className="course-library">
           {courses.map((course) => (
