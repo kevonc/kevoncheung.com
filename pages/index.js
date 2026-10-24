@@ -1,4 +1,4 @@
-import { useEffect } from 'react'
+import { useEffect, useState } from 'react'
 import Layout from '../components/Layout'
 import SocialLinks from '../components/SocialLinks'
 import Link from 'next/link'
@@ -8,40 +8,93 @@ import matter from 'gray-matter'
 import { marked } from 'marked'
 import { getPosts, getTopics } from '../lib/articles'
 
+const KIT_FORM_ID = '10090961'
+
 export default function Home({ posts, topics, projects, homeContent, homeTitle }) {
   const getTopicName = (topicSlug) => {
     const topic = topics.find(t => t.slug === topicSlug?.toLowerCase().replace(/\s+/g, '-'))
     return topic?.title || topicSlug
   }
 
+  const [subscribeStatus, setSubscribeStatus] = useState('idle')
+  const [subscribeMessage, setSubscribeMessage] = useState('')
+
   useEffect(() => {
-    // Load Senja widget script
     const senjaScript = document.createElement('script')
     senjaScript.src = 'https://widget.senja.io/widget/34da712b-077a-4a62-8332-fb04f41dfe74/platform.js'
     senjaScript.async = true
     document.body.appendChild(senjaScript)
 
-    // Remove any existing Kit script first
-    const existingScript = document.querySelector('script[data-uid="e610788a6b"]')
-    if (existingScript) {
-      existingScript.remove()
-    }
-
-    // Create and add the Kit script
-    const kitScript = document.createElement('script')
-    kitScript.src = 'https://smallschool.kit.com/e610788a6b/index.js'
-    kitScript.async = true
-    kitScript.setAttribute('data-uid', 'e610788a6b')
-    document.getElementById('subscription-container').appendChild(kitScript)
-
     return () => {
       document.body.removeChild(senjaScript)
-      const script = document.querySelector('script[data-uid="e610788a6b"]')
-      if (script) {
-        script.remove()
-      }
     }
   }, [])
+
+  async function handleSubscribe(event) {
+    event.preventDefault()
+    const form = event.currentTarget
+    const email = new FormData(form).get('email_address')
+    setSubscribeStatus('submitting')
+    setSubscribeMessage('')
+
+    // Open during the click. This tab waits, then sends itself to Kit.
+    // Sending a blank tab to Kit after the request returns gets blocked, so the signup never finishes.
+    const nonce = crypto.randomUUID()
+    const storageKey = `kit-confirm:${nonce}`
+    const confirmationTab = window.open(`/confirm-subscription?nonce=${encodeURIComponent(nonce)}`, '_blank')
+
+    try {
+      const response = await fetch(`https://app.kit.com/forms/${KIT_FORM_ID}/subscriptions`, {
+        method: 'POST',
+        headers: {
+          Accept: 'application/json',
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({ email_address: email }),
+      })
+      const data = await response.json()
+
+      if (!response.ok || data.status === 'failed') {
+        confirmationTab?.close()
+        localStorage.removeItem(storageKey)
+        setSubscribeStatus('error')
+        setSubscribeMessage(data.errors?.messages?.[0] || 'Something went wrong. Please try again.')
+        return
+      }
+
+      if (data.status === 'quarantined' && data.url) {
+        let handedOff = false
+        let tabOpen = false
+        try {
+          tabOpen = Boolean(confirmationTab && !confirmationTab.closed)
+        } catch {}
+        if (tabOpen) {
+          try {
+            localStorage.setItem(storageKey, data.url)
+            handedOff = true
+          } catch {}
+        }
+        if (!handedOff) {
+          confirmationTab?.close()
+          localStorage.removeItem(storageKey)
+          window.location.assign(data.url)
+          return
+        }
+      } else {
+        confirmationTab?.close()
+        localStorage.removeItem(storageKey)
+      }
+
+      form.reset()
+      setSubscribeStatus('success')
+      setSubscribeMessage('Success! Now check your email to confirm your subscription.')
+    } catch {
+      confirmationTab?.close()
+      localStorage.removeItem(storageKey)
+      setSubscribeStatus('error')
+      setSubscribeMessage('Something went wrong. Please try again.')
+    }
+  }
 
   return (
     <Layout title="Home">
@@ -50,15 +103,21 @@ export default function Home({ posts, topics, projects, homeContent, homeTitle }
         <div className="flex flex-col xl:flex-row xl:gap-12 xl:-mx-24 items-start justify-between mb-24">
           <div className="flex-1 max-w-2xl">
             <h1 className="text-4xl mb-6">{homeTitle}</h1>
-            
+            <div className="float-right mb-2 ml-4 w-[12rem] aspect-[2/3] overflow-hidden rounded-2xl xl:hidden">
+              <img
+                src="/images/kevon-home.jpg"
+                alt="Kevon Cheung"
+                className="h-full w-full object-cover"
+              />
+            </div>
             <div 
               className="space-y-6 text-lg prose"
               dangerouslySetInnerHTML={{ __html: homeContent }}
             />
-            <SocialLinks />
+            <SocialLinks className="clear-both xl:clear-none" />
           </div>
 
-          <div className="w-full max-w-[640px] mx-auto mt-10 aspect-[4/3] xl:w-[340px] xl:mx-0 xl:mt-0 xl:aspect-[3/4] rounded-2xl overflow-hidden shrink-0">
+          <div className="hidden w-full max-w-[640px] mx-auto mt-10 aspect-[4/3] rounded-2xl overflow-hidden shrink-0 xl:block xl:w-[340px] xl:mx-0 xl:mt-0 xl:aspect-[3/4]">
             <img 
               src="/images/kevon-home.jpg" 
               alt="Kevon Cheung" 
@@ -71,10 +130,27 @@ export default function Home({ posts, topics, projects, homeContent, homeTitle }
         <div className="bg-[#16423c] rounded-xl -mx-0.6 sm:-mx-6 md:-mx-8 lg:-mx-16 xl:-mx-24 2xl:-mx-32 px-6 sm:px-8 md:px-10 lg:px-16 xl:px-24 2xl:px-32 py-16 mb-24">
           <div className="max-w-3xl mx-auto text-white">
             <h2 className="text-white mt-0 mb-4">Subscribe to bounce ideas with me</h2>
-            <p className="text-lg mb-2">You'll get my <span class="italic">latest ideas, learnings, and even frustrations</span> directly in your inbox. I love connecting over email too.</p>
-            <div id="subscription-container">
-              {/* Kit script will be embedded here */}
-            </div>
+            <p className="text-lg mb-2">You'll get my <span className="italic">latest ideas, learnings, and even frustrations</span> directly in your inbox. I love connecting over email too.</p>
+            {subscribeStatus === 'success' ? (
+              <p className="subscribe-message" role="status">{subscribeMessage}</p>
+            ) : (
+              <form className="subscribe-form" onSubmit={handleSubscribe}>
+                <input
+                  type="email"
+                  name="email_address"
+                  placeholder="Email Address"
+                  aria-label="Email Address"
+                  required
+                  disabled={subscribeStatus === 'submitting'}
+                />
+                <button type="submit" disabled={subscribeStatus === 'submitting'}>
+                  {subscribeStatus === 'submitting' ? 'Subscribing…' : 'Subscribe'}
+                </button>
+                {subscribeStatus === 'error' && (
+                  <p className="subscribe-message is-error" role="alert">{subscribeMessage}</p>
+                )}
+              </form>
+            )}
           </div>
         </div>
 

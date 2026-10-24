@@ -99,7 +99,11 @@ export function CourseModulePanel({ course, lesson }) {
     const top = active.offsetTop
     const bottom = top + active.offsetHeight
     if (top < panel.scrollTop + 80 || bottom > panel.scrollTop + panel.clientHeight) {
-      panel.scrollTop = Math.max(0, top - panel.clientHeight / 3)
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+      panel.scrollTo({
+        top: Math.max(0, top - panel.clientHeight / 3),
+        behavior: reduceMotion ? 'auto' : 'smooth',
+      })
     }
   }, [lesson?.slug])
 
