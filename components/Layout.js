@@ -13,6 +13,7 @@ export default function Layout({
   metaImage,
   robotsDirective = 'index, follow',
   articlePanel,
+  sidePanel,
   activeTopicSlug,
 }) {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
@@ -73,8 +74,9 @@ export default function Layout({
         activeTopicSlug={activeTopicSlug || articlePanel?.topicSlug}
       />
 
-      <div className={`site-main${articlePanel ? ' has-article-panel' : ''}`}>
+      <div className={`site-main${articlePanel || sidePanel ? ' has-article-panel' : ''}`}>
         {articlePanel && <ArticlePanel {...articlePanel} />}
+        {sidePanel}
 
         <div className="content-column">
           <main className="page-content">{children}</main>

@@ -16,6 +16,7 @@ function Icon({ type }) {
     work: <><rect x="3" y="7" width="18" height="13" rx="2" /><path d="M8 7V4h8v3M3 12h18" /></>,
     articles: <><path d="M5 3h11l3 3v15H5z" /><path d="M8 9h8M8 13h8M8 17h5" /></>,
     arrow: <><path d="M7 17 17 7M8 7h9v9" /></>,
+    course: <><path d="M4 6h16v12H4z" /><path d="m10 9 5 3-5 3z" /></>,
   }
 
   return (
@@ -82,7 +83,7 @@ export default function SiteSidebar({ isOpen, onClose, activeTopicSlug }) {
           <div className="sidebar-group">
             <p className="sidebar-label">Resources</p>
             <NavLink href="https://kevoncheung.substack.com/" icon="arrow" external>Newsletter</NavLink>
-            <NavLink href="https://publiclab.co/build-in-public-mastery" icon="arrow" external>Course</NavLink>
+            <NavLink href="/courses" icon="course" onNavigate={onClose}>Courses</NavLink>
           </div>
         </nav>
       </aside>

@@ -1,0 +1,586 @@
+{
+  "slug": "build-in-public-mastery",
+  "title": "Build in Public Mastery",
+  "description": "Show your work, tell better stories, and grow an audience by building in public. This course made $150,000 USD in sales, now free for everyone.",
+  "pitch": {
+    "lede": "If you give people a way to follow your journey, they will. This is the course for showing your work, telling better stories, and growing an audience in public.",
+    "pains": [
+      "You know who you are in real life, and you don't know how to show it online.",
+      "Coming up with something new to share is a grind.",
+      "You don't want to post platitudes or generic advice. That's not you.",
+      "When a post gets no reply, you wonder if people are judging you.",
+      "You've been spending too much time on content, and you're close to quitting."
+    ],
+    "outcomes": [
+      "Show your work while it is still in progress, instead of waiting until it is finished.",
+      "Tell stories from your past, your present, and what you're building next.",
+      "Involve people so they help you decide what to build.",
+      "Bring people from social media onto your email list.",
+      "Keep a simple rhythm so showing up doesn't burn you out."
+    ],
+    "testimonials": [
+      {
+        "quote": "I always thought I wasn't good enough. That was the #1 reason I built most things in private. Now I'm a confident creator putting my thoughts out there.",
+        "name": "Jannis Fedoruk-Betschki",
+        "detail": "Austria · Web designer and creator"
+      },
+      {
+        "quote": "I felt like I couldn't compete with the sea of experts on social media. Now I'm not afraid to post my experiments online. I can be myself, and people still support me.",
+        "name": "Javier Luis Gomez",
+        "detail": "Philippines · Health coach"
+      },
+      {
+        "quote": "I don't think things have to be that linear. It's more like building relationships, and then some things come out of that. I definitely got signups because of being more public.",
+        "name": "Cathy Raffaele",
+        "detail": "Australia · Educator"
+      }
+    ]
+  },
+  "image": "https://i.ytimg.com/vi/d8N-Oa3xQAs/hqdefault.jpg",
+  "playlist": "https://www.youtube.com/playlist?list=PLkJDOalSZDHGS33zS3mC2HYR7iwkkQfws",
+  "modules": [
+    {
+      "slug": "lets-get-rolling",
+      "title": "Let's get rolling",
+      "lessons": [
+        {
+          "slug": "you-cannot-not-watch-this-first",
+          "title": "You cannot NOT watch this first",
+          "episode": 1,
+          "youtubeId": "d8N-Oa3xQAs",
+          "notes": ""
+        },
+        {
+          "slug": "how-you-can-set-yourself-up-for-success",
+          "title": "How you can set yourself up for success",
+          "episode": 2,
+          "youtubeId": "wVYnj59cDVs",
+          "notes": ""
+        },
+        {
+          "slug": "do-this-to-hit-the-road",
+          "title": "Do THIS to hit the road",
+          "episode": 3,
+          "youtubeId": "wsuf4n6lEG8",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "slug": "start-you-off-on-this-public-path",
+      "title": "Start you off on this public path",
+      "lessons": [
+        {
+          "slug": "i-can-see-your-future",
+          "title": "I can see your future. This is going to happen",
+          "episode": 4,
+          "youtubeId": "vvgJ3kLglR4",
+          "notes": ""
+        },
+        {
+          "slug": "what-build-in-public-is-in-a-nutshell",
+          "title": "What Build in Public is in a nutshell",
+          "episode": 5,
+          "youtubeId": "XBmHOVGLxAE",
+          "notes": ""
+        },
+        {
+          "slug": "the-one-mission-and-the-side-benefits",
+          "title": "The ONE mission & the side benefits",
+          "episode": 6,
+          "youtubeId": "-4Vaek0w0XY",
+          "notes": ""
+        },
+        {
+          "slug": "what-can-you-build-in-public",
+          "title": "What can you Build in Public?",
+          "episode": 7,
+          "youtubeId": "Gtyk6oMU6ds",
+          "notes": ""
+        },
+        {
+          "slug": "who-are-you-building-in-public-with",
+          "title": "Who are you Building in Public with?",
+          "episode": 8,
+          "youtubeId": "p5exH7me1jk",
+          "notes": ""
+        },
+        {
+          "slug": "where-should-you-build-in-public",
+          "title": "Where should you build in public?",
+          "episode": 9,
+          "youtubeId": "LMBQOu6gxHs",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "slug": "reset-what-you-know-about-social-media",
+      "title": "Reset what you know about social media",
+      "lessons": [
+        {
+          "slug": "biggest-struggle-68-followers",
+          "title": "BIGGEST struggle: “I only have 68 followers”",
+          "episode": 10,
+          "youtubeId": "JWfp4yeNHGA",
+          "notes": ""
+        },
+        {
+          "slug": "vulnerability-the-wrong-way",
+          "title": "You've been looking at vulnerability the wrong way",
+          "episode": 11,
+          "youtubeId": "5A4oD9DIqeY",
+          "notes": ""
+        },
+        {
+          "slug": "social-media-can-be-dark-or-bright",
+          "title": "Social media can be dark or bright. Your choice",
+          "episode": 12,
+          "youtubeId": "J1PQe88PbZU",
+          "notes": ""
+        },
+        {
+          "slug": "fast-track-to-10000-followers",
+          "title": "How to fast-track to 10,000 followers effortlessly",
+          "episode": 13,
+          "youtubeId": "gvTJDPmyIIE",
+          "notes": ""
+        },
+        {
+          "slug": "big-accounts-mean-nothing",
+          "title": "Big accounts mean nothing if followers are not loyal",
+          "episode": 14,
+          "youtubeId": "xAPZ7QWqz1E",
+          "notes": ""
+        },
+        {
+          "slug": "exercise-imagine-youre-this-little-girl",
+          "title": "Exercise: Imagine you're this little girl",
+          "episode": 15,
+          "youtubeId": "oWrXaDDFhL0",
+          "notes": ""
+        },
+        {
+          "slug": "dont-be-the-annoying-experts",
+          "title": "Don't be the annoying experts",
+          "episode": 16,
+          "youtubeId": "__gN4wXRHK0",
+          "notes": ""
+        },
+        {
+          "slug": "a-small-following-is-perfect",
+          "title": "A small following is perfect! It is exactly what you need",
+          "episode": 17,
+          "youtubeId": "PeifNxk3r58",
+          "notes": ""
+        },
+        {
+          "slug": "exercise-3-things-youll-do-differently",
+          "title": "Exercise: 3 Things you'll do differently now",
+          "episode": 18,
+          "youtubeId": "xzW0fKgvo04",
+          "notes": ""
+        },
+        {
+          "slug": "are-you-bragging",
+          "title": "Are you bragging when you build in public?",
+          "episode": 19,
+          "youtubeId": "zet_tnZjAnU",
+          "notes": ""
+        },
+        {
+          "slug": "what-to-do-with-critics",
+          "title": "What to do with critics, if there's any",
+          "episode": 20,
+          "youtubeId": "JUcDKYpj_p8",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "slug": "document-dont-create",
+      "title": "Document, don't create",
+      "lessons": [
+        {
+          "slug": "why-did-you-take-so-many-photos",
+          "title": "Why did you take so many photos?",
+          "episode": 21,
+          "youtubeId": "x679UdRtjOE",
+          "notes": ""
+        },
+        {
+          "slug": "content-marketing-vs-showing-your-work",
+          "title": "Content marketing vs showing your work",
+          "episode": 22,
+          "youtubeId": "XoTkogAsIHI",
+          "notes": ""
+        },
+        {
+          "slug": "three-types-of-stories",
+          "title": "3 types of stories: Past, Present, and Future",
+          "episode": 23,
+          "youtubeId": "cyU2BZEcYoM",
+          "notes": ""
+        },
+        {
+          "slug": "my-stupid-simple-way-to-document",
+          "title": "My stupid simple way to document",
+          "episode": 24,
+          "youtubeId": "1AaHJ8-7yeU",
+          "notes": ""
+        },
+        {
+          "slug": "exercise-document-everything-you-can",
+          "title": "Exercise: Document everything you can",
+          "episode": 25,
+          "youtubeId": "vuHbrVM2caI",
+          "notes": ""
+        },
+        {
+          "slug": "handpick-the-right-stories",
+          "title": "Handpick the right stories to share",
+          "episode": 26,
+          "youtubeId": "ZVOduKI-i6A",
+          "notes": ""
+        },
+        {
+          "slug": "documentation-scope",
+          "title": "Get in the flow with your documentation scope",
+          "episode": 27,
+          "youtubeId": "wuHEFxFjMSs",
+          "notes": ""
+        },
+        {
+          "slug": "marketing-rule-of-7",
+          "title": "You got to know the marketing rule of 7",
+          "episode": 28,
+          "youtubeId": "YCRgJQcnSvY",
+          "notes": ""
+        },
+        {
+          "slug": "you-can-help-me-with-this",
+          "title": "You can help me with this",
+          "episode": 29,
+          "youtubeId": "3cOlIer0WyA",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "slug": "show-your-work-to-serve-the-community",
+      "title": "Show your work to serve the community",
+      "lessons": [
+        {
+          "slug": "the-sad-reality-of-talking-about-your-work",
+          "title": "The sad reality when you talk about your work publicly",
+          "episode": 30,
+          "youtubeId": "8IShqWvJZFM",
+          "notes": ""
+        },
+        {
+          "slug": "show-to-serve",
+          "title": "Make them care #1: Show to serve",
+          "episode": 31,
+          "youtubeId": "5pjvsUFaCqw",
+          "notes": ""
+        },
+        {
+          "slug": "show-to-hook",
+          "title": "Make them care #2: Show to hook",
+          "episode": 32,
+          "youtubeId": "ASMZO-nxS5w",
+          "notes": ""
+        },
+        {
+          "slug": "show-to-connect",
+          "title": "Make them care #3: Show to connect",
+          "episode": 33,
+          "youtubeId": "Iai2IdkwYKA",
+          "notes": ""
+        },
+        {
+          "slug": "what-to-share-vs-not-to-share",
+          "title": "What to share VS not to share",
+          "episode": 34,
+          "youtubeId": "xYyOfG_bU4M",
+          "notes": ""
+        },
+        {
+          "slug": "exercise-posts-that-serve-hook-and-connect",
+          "title": "Exercise: Create your social posts to serve, hook, and connect",
+          "episode": 35,
+          "youtubeId": "a8nY3CMSfVA",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "slug": "involve-your-audience-to-help-you-build",
+      "title": "Involve your audience to help you build",
+      "lessons": [
+        {
+          "slug": "the-more-you-involve-the-faster-you-scale",
+          "title": "The more you involve, the faster you scale",
+          "episode": 36,
+          "youtubeId": "DaV6GXcVWes",
+          "notes": ""
+        },
+        {
+          "slug": "why-do-they-want-to-be-in-your-community",
+          "title": "But why do they want to be in your community?",
+          "episode": 37,
+          "youtubeId": "2AUXavEM8eo",
+          "notes": ""
+        },
+        {
+          "slug": "put-down-this-one-thing",
+          "title": "Put down this ONE thing",
+          "episode": 38,
+          "youtubeId": "L0XfZ6nKFwY",
+          "notes": ""
+        },
+        {
+          "slug": "it-all-comes-down-to-conversations",
+          "title": "It all comes down to having conversations",
+          "episode": 39,
+          "youtubeId": "jPBab0HCwqA",
+          "notes": ""
+        },
+        {
+          "slug": "the-dating-framework",
+          "title": "Create conversations with the DATING framework",
+          "episode": 40,
+          "youtubeId": "HE2OotC7zbI",
+          "notes": ""
+        },
+        {
+          "slug": "involve-your-community-publicly",
+          "title": "How to involve your community publicly? 5+1 ways",
+          "episode": 41,
+          "youtubeId": "eBJ4QeSgebc",
+          "notes": ""
+        },
+        {
+          "slug": "also-involve-people-privately",
+          "title": "Also involve people privately",
+          "episode": 42,
+          "youtubeId": "D-Trqj-AWJ8",
+          "notes": ""
+        },
+        {
+          "slug": "test-ideas",
+          "title": "Test ideas. Don't ever build things if there's no signal",
+          "episode": 43,
+          "youtubeId": "P7fECI6qv04",
+          "notes": ""
+        },
+        {
+          "slug": "create-a-flywheel",
+          "title": "Create a flywheel and go 200km/hour",
+          "episode": 44,
+          "youtubeId": "C5hxV48SUy0",
+          "notes": ""
+        },
+        {
+          "slug": "how-to-handle-public-feedback",
+          "title": "How to handle all sorts of public feedback",
+          "episode": 45,
+          "youtubeId": "D8dAC2U4pZ8",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "slug": "flow-people-from-social-to-email",
+      "title": "Flow people from social to email",
+      "lessons": [
+        {
+          "slug": "do-you-have-an-email-list",
+          "title": "Do you have an email list?",
+          "episode": 47,
+          "youtubeId": "V4c_tSUwtfA",
+          "notes": ""
+        },
+        {
+          "slug": "dont-be-the-router-everyone-hates",
+          "title": "Don't be the router everyone hates",
+          "episode": 48,
+          "youtubeId": "muLmR_gnXEo",
+          "notes": ""
+        },
+        {
+          "slug": "the-ideal-social-presence",
+          "title": "The ideal social presence (40-20-20-20)",
+          "episode": 49,
+          "youtubeId": "q6RRPghybHQ",
+          "notes": ""
+        },
+        {
+          "slug": "exercise-study-these-awesome-creators",
+          "title": "Exercise: study these awesome creators",
+          "episode": 50,
+          "youtubeId": "W89Es_PJPfA",
+          "notes": ""
+        },
+        {
+          "slug": "optimize-your-social-profiles",
+          "title": "How to optimize your social profiles to bring people into your email list",
+          "episode": 51,
+          "youtubeId": "vAm2dYdFHtw",
+          "notes": ""
+        },
+        {
+          "slug": "exercise-optimize-your-social-profile",
+          "title": "Exercise: optimize your social profile",
+          "episode": 52,
+          "youtubeId": "gWEQjBn75q4",
+          "notes": ""
+        },
+        {
+          "slug": "when-do-you-add-a-link",
+          "title": "When do you add a link to your project on social profiles?",
+          "episode": 53,
+          "youtubeId": "ILdtkpBQJyE",
+          "notes": ""
+        },
+        {
+          "slug": "an-email-list-of-any-size",
+          "title": "What to do with an email list of any size",
+          "episode": 54,
+          "youtubeId": "Bk9eox8VBuA",
+          "notes": ""
+        },
+        {
+          "slug": "design-a-strategic-invitation",
+          "title": "Design a Strategic Invitation to bring people closer",
+          "episode": 55,
+          "youtubeId": "Yr0nOeMXAeQ",
+          "notes": ""
+        },
+        {
+          "slug": "build-in-public-via-email",
+          "title": "How I build in public & involve my community via emails",
+          "episode": 56,
+          "youtubeId": "yCx3pimLnug",
+          "notes": ""
+        },
+        {
+          "slug": "leverage-emails-after-launching",
+          "title": "How to leverage emails after launching your product",
+          "episode": 57,
+          "youtubeId": "sTDon5DWtds",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "slug": "systemize-to-maximize-your-impact",
+      "title": "Systemize to maximize your impact",
+      "lessons": [
+        {
+          "slug": "breathe-in-breathe-out",
+          "title": "Breathe in, breathe out",
+          "episode": 58,
+          "youtubeId": "7XlblI-NUbM",
+          "notes": ""
+        },
+        {
+          "slug": "a-good-system-allows-you-to-get-derailed",
+          "title": "A good system allows you to get derailed",
+          "episode": 59,
+          "youtubeId": "L_4793mPtGc",
+          "notes": ""
+        },
+        {
+          "slug": "dont-create-content-on-the-fly",
+          "title": "Why it is a terrible idea to create content on the fly",
+          "episode": 60,
+          "youtubeId": "pc6TlZnFJFA",
+          "notes": ""
+        },
+        {
+          "slug": "introducing-docs",
+          "title": "Introducing DOCS: Your Content Creation Flow",
+          "episode": 61,
+          "youtubeId": "EFpmP9aOUkA",
+          "notes": ""
+        },
+        {
+          "slug": "set-up-your-dedicated-hours",
+          "title": "Set up your dedicated hours",
+          "episode": 62,
+          "youtubeId": "3yZ9p5SbM1E",
+          "notes": ""
+        },
+        {
+          "slug": "reuse-your-content",
+          "title": "Be kind to yourself. Reuse your content everywhere",
+          "episode": 63,
+          "youtubeId": "i-793SD3jOY",
+          "notes": ""
+        },
+        {
+          "slug": "youre-allowed-to-take-breaks",
+          "title": "You're allowed to take breaks, as long as you prepare for them",
+          "episode": 64,
+          "youtubeId": "EQyixRNKiSg",
+          "notes": ""
+        },
+        {
+          "slug": "introducing-broc",
+          "title": "Introducing BROC: Your Community Engagement System",
+          "episode": 65,
+          "youtubeId": "-R5BzugH2Is",
+          "notes": ""
+        },
+        {
+          "slug": "lets-talk-about-tools",
+          "title": "Let's talk about tools",
+          "episode": 66,
+          "youtubeId": "y3jntEqa1NU",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "slug": "time-to-bring-it-all-together",
+      "title": "Time to bring it all together",
+      "lessons": [
+        {
+          "slug": "oh-good-time-flies",
+          "title": "Oh! Good time flies",
+          "episode": 67,
+          "youtubeId": "5Ecb7sWa0oI",
+          "notes": ""
+        },
+        {
+          "slug": "can-you-do-me-a-broccolious-favor",
+          "title": "Can you do me a broccolious favor?",
+          "episode": 68,
+          "youtubeId": "7p4s2oBmxmA",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "slug": "bonus",
+      "title": "Bonus",
+      "lessons": [
+        {
+          "slug": "how-to-build-in-public-on-instagram",
+          "title": "How to Building in Public on Instagram",
+          "episode": 69,
+          "youtubeId": "iICTm2VfzxE",
+          "notes": ""
+        },
+        {
+          "slug": "what-to-do-if-i-am-not-sure-what-to-build",
+          "title": "What to do if I am not sure what to build?",
+          "episode": 70,
+          "youtubeId": "2Ki3qoSD2ls",
+          "notes": ""
+        }
+      ]
+    }
+  ]
+}

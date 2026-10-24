@@ -17,8 +17,10 @@ function getStaticPages() {
   const excludePaths = ['/[slug]', '/topic/*']  // Only exclude dynamic article pages and topic pages
 
   function shouldIncludePath(path) {
+    if (path.includes('[')) return false
+
     // Always include root and static pages
-    if (path === '/' || ['/about', '/now', '/parenting-playbook', '/articles', '/unsubscribed'].includes(path)) {
+    if (path === '/' || ['/about', '/now', '/parenting-playbook', '/articles', '/unsubscribed', '/courses'].includes(path)) {
       return true
     }
     
@@ -117,8 +119,21 @@ ${allUrls.join('\n')}
 </urlset>`
 }
 
+function getCoursePages() {
+  const courseFile = path.join('content', 'courses', 'build-in-public-mastery.json')
+  if (!fs.existsSync(courseFile)) return []
+
+  const course = JSON.parse(fs.readFileSync(courseFile, 'utf-8'))
+  return [
+    `/courses/${course.slug}`,
+    ...course.modules.flatMap((module) =>
+      module.lessons.map((lesson) => `/courses/${course.slug}/${lesson.slug}`)
+    ),
+  ]
+}
+
 // Get static pages
-const staticPages = getStaticPages()
+const staticPages = [...new Set([...getStaticPages(), ...getCoursePages()])]
 
 // Get posts
 const files = fs.readdirSync(path.join('content', 'articles'))
