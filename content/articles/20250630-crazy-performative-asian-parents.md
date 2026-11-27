@@ -93,7 +93,7 @@ I pulled out some chairs and placed them in the center of the living room. Found
 
 We had a ton of fun for an hour. We were interacting as parents and kids. We were acting and laughing. It requires no playhouse facilities, no extra manpower, and not even a dollar. Role playing is the best.
 
-![Airplane Role Play with Avery and Audrey](images/blog/crazy-performative-asian-parents-airplane-mode.png)
+![Airplane Role Play with Avery and Audrey](/images/articles/crazy-performative-asian-parents-airplane-mode.png)
 
 About acquiring new experiences, having some new activities to do is definitely cool. I’d love that for my girls. But it’s also about what we think success looks like. Do you want to send your kids away to enrich their lives, or do you want to spend time to bond with them? 
 
@@ -147,7 +147,7 @@ One time, her dance teacher mentioned a mini performance. We thought: great, tim
 
 This is how she did:
 
-![Avery First Dance Performance](images/blog/crazy-performative-asian-parents-avery-dance.png)
+![Avery First Dance Performance](/images/articles/crazy-performative-asian-parents-avery-dance.png)
 
 The way she practiced, got ready before going on, performed her best, and felt that she had a fabulous time = how achievements look to my wife and me.
 
@@ -189,7 +189,7 @@ The teacher asks what her favorite songs are (Disney, of course). Then they crea
 >
 > It’s **powerful**.
 
-![Avery Learning the Piano](images/blog/crazy-performative-asian-parents-piano.png)
+![Avery Learning the Piano](/images/articles/crazy-performative-asian-parents-piano.png)
 
 I especially appreciate the part where they create music first and then play to enjoy it. They are not simply flipping open a textbook and playing random sounds that my daughter doesn’t appreciate.
 

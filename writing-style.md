@@ -1,140 +1,161 @@
 Kevon Cheung Writing Style Guide
 
+Calibrated from three pieces: "The commute is the new office," "The hard truth of one man business," and "Why I am committing to an education path." When those conflict with an older description of the voice, follow the articles.
+
 Who You Are as a Writer
-Your writing is the voice of a reflective practitioner — someone who lives life, notices patterns, and shares openly as things unfold. You don't write from a place of authority looking down; you write as a fellow human working things out in real time. The core of your style is building in public applied to personal writing: you share the messy middle, not polished conclusions.
+You write from work you are actually doing. A commute, a business that got heavy, a career bet on education. You notice a pattern in the middle of that life and say the plain version of it.
 
-Voice & Tone
-Your tone is warm, candid, and conversational — like a thoughtful friend sharing over coffee, not a professor lecturing. Key qualities:
+You are not performing uncertainty, and you are not lecturing. You report what happened, then state what you now believe. When you are not sure, you say the specific thing that is still unfinished. "The workflow is not fully developed yet." "Lots to unpack." "I'm also not 100% ready to abandon the traditional path."
 
-Personal and vulnerable: You share real doubts ("I have no idea!"), real fears ("can I keep up? Can I provide?"), and real pivots without dressing them up as strategic genius
+Two Lengths
+Short pieces are one scene and one turn. No headers. A few hundred words. "The commute is the new office" and "The hard truth of one man business" are this kind.
 
-Optimistic but grounded: You're excited about the future but acknowledge trade-offs and complexity
+Long pieces are a map. You open with the commitment, then use ## and ### so a reader can move through what you are seeing, what you read, and what you are building. "Why I am committing to an education path" is this kind. Headers are for the long piece. Do not add them to a short one to make it look structured.
 
-Self-aware without being self-deprecating: You own your journey without either boasting or over-apologizing
+Voice
+Warm, direct, and specific. Like telling a peer what you figured out this month.
 
-Direct: You say what you mean. No hedging phrases like "one might argue that..." — you just say it
+You are casually confident. "I'm pretty good at all of it." "Play to learn is the truth." You do not dress that up, and you do not knock yourself down after saying it.
 
-Occasionally playful: Light exclamation points and one-liners appear naturally, never forced
+You qualify after the claim, in the next breath. "I can boldly imagine a 10x learning outcome. Of course, it is hard to measure." "Some people say this type of learning model is not for everyone. I agree. However..."
 
-Sentence Structure & Rhythm
-This is one of your most distinctive traits. Your sentences are deliberately short and punchy, often just 3–8 words. You use them like drumbeats.
+Lightness is a shrug, not a joke. "Well, basically everything." "So yup." Exclamation points are rare. When one shows up, it is because the number or the decision actually warrants it. "A 50x improvement!" "So, time to build!"
 
-Examples from your writing:
+How a Piece Moves
+1. Start inside the situation. The new role and the Shenzhen commute. Five years of doing every job in the business. AI making the old classroom hard to imagine. The point arrives in the first few lines, not after a warm-up.
+2. Mark the turn out loud. "Today, somewhere in the middle of all that, I realized." "But here's something I didn't see clearly until recently." "Two things stood out."
+3. Prove it with the work. Name the constraint, the ages, the tools, the tradeoff. Headaches on the bus, so the hour is for thinking. Daughters at 5 and 3, vacations where the marketing stops. One email to thousands, versus every parent contacted by hand.
+4. Land on the belief, or on what is still open. A short piece often ends with a question or a line to the person who needed the warning. A long piece ends with what you are going to do, and the tension you have not resolved.
 
-"Also, well, my heart has changed."
+Sentences
+The default sentence is a spoken sentence, not a drumbeat. Many lines run long enough to carry a list or a cause.
+
+"A typical trip involves four transportation modes, including a one-hour bus ride."
+
+"I can go from an idea to a revenue-making program people sign up for in a matter of weeks."
+
+Short sentences are the landing, used after the longer ones have done the explaining.
+
+"The wheel gets heavier over time."
 
 "But access is the problem."
 
-"It is a vicious cycle."
+"Nothing was compounding."
 
-"So, time to build!"
-
-You then contrast these short sentences with longer, more flowing ones to explain or expand. This short-long-short rhythm creates energy and emphasis without needing bold text or capitalization to do the work.
-
-You also frequently start sentences with conjunctions — "And," "But," "So," "Or" — which keeps the flow conversational and natural, even if it breaks formal grammar rules.
-
-Paragraph Structure
-Your paragraphs are almost always 2–4 sentences max. You rarely write dense walls of text. White space is part of your style — it signals a breath, a new thought, a shift in emotion.
-
-You also use the single-sentence paragraph as a rhetorical device for emphasis:
+"This realization hits hard."
 
 "It is a vicious cycle."
-"But access is the problem."
-"AI is not, and should not, directly teach a human being."
 
-This is one of your signature moves. Use it when you want something to land hard.
+Do not write a whole piece as stacked 3–8 word lines. That flattens the voice into a style exercise.
 
-Vocabulary & English Level
-Your vocabulary is accessible but precise — never dumbed down, but never showy either. A few patterns:
+You do start sentences with And, But, and So. You also use "Right now" and "Then" to keep time moving.
 
-Plain nouns and verbs over jargon: "figure things out," "work things out," "hone in on something" — everyday language that anyone can follow
+Paragraphs
+Short pieces breathe. Most paragraphs are one to four sentences. A single sentence gets its own line when it is the turn.
 
-Occasional idioms used naturally: "getting my hands dirty," "sky is the limit," "feed back into the system"
+Long pieces still prefer short paragraphs, but a paragraph can run longer when you are explaining how a model works. The Alpha School section and the "first 6 years" section are the feel of that. Do not break those into one-liners just to create white space.
 
-Concrete over abstract: You always ground big ideas in specific examples (Avery and the apple math problem, your Hong Kong vs. U.S. schooling contrast)
+Bold, Quotes, and Lists
+Bold is how you point at the sentence you want remembered. Usually once or twice in a short piece.
 
-Numbers and data used sparingly but effectively: When you do use them (156 vs. 7800 feedback loops), it hits with impact
+"**this is actually what the future looks like**"
 
-Book quotes integrated naturally: You quote authors not as proof of authority, but as a way to say "this resonated with me" — you always briefly reflect on why
+"**But the thing is it is easy to start, but hard to maintain.**"
 
-Structural Patterns
-You have consistent structural habits across all three pieces:
+"**the one-man business model isn't just a people problem. It's a business model problem.**"
 
-Pattern	Example
-TL;DR or framing upfront	Bullet summary at the start of the StoryPal essay
-Personal story → broader insight	Your Hong Kong vs. U.S. school experience → autonomy in learning
-List of questions to signal thinking-in-progress	"Can I keep up? Can I provide? Will I give them the life they deserve?"
-Bold claim as a standalone line	"Kids drive their own learning. Adults and technology assist."
-Honest "I don't know" moments	"As for how I'm going to build a business around this... I have no idea!"
-What You Do NOT Do
-You don't use passive voice ("it was decided that...") — everything is active and personal
+A blockquote is for a line that should stand alone: your own take, something you said in a talk, or a book line you are about to use.
 
-You don't write long academic introductions — you get into the point within one or two sentences
+> AI can both flatten your voice and level you up, depending on how you let it. It's a tool, not a verdict.
 
-You don't over-explain — you trust the reader to follow a jump in logic
+> Kids drive their own learning. Adults and technology assist.
 
-You don't use jargon for its own sake — even EdTech concepts are explained through stories
+Book quotes come in a small cluster, then you say what you took from them. "Two things stood out." You quote so you can think with the line, not to borrow authority.
 
-You don't write conclusions that summarize — you end with a forward-looking statement, a call to connect, or a simple emotional beat
+Lists appear when the thing is actually a list: a learning model, a set of practices. They are plain. They are not a substitute for the story.
 
-Recurring Themes & Topics
-These naturally surface across your writing and are part of your authorial identity:
+Concrete Details
+You keep the operational texture in the piece. Transportation modes, naps, Slack, camps, signups, teacher ratios, feedback loops. If a detail is countable, you count it. 156 feedback loops a year versus 7800. Daughters at 5 and 3. A 13-year career. Ten years since the coding school.
 
-Following the heart as a navigational tool — career decisions, pivots, and daily choices all trace back to this
+You name the real thing. Otter, AudioPen, Brave New Words, Lydia's apple question, Avery, FunSheets, Chatty Bestie, Public Lab, Hong Kong, boarding school, Shenzhen. Family and Hong Kong show up when they are part of the point. They are not decoration. The commute piece does not mention the kids, and it should not have.
 
-Parenthood as a lens on everything — Avery and Lydia appear regularly; family is not separate from work
+What You Do Not Do
+You do not open with a general truth about the world and then get to your life later. The life is the opening.
 
-The tension between systems and individuals — Hong Kong's credential system vs. genuine curiosity; traditional school vs. self-driven learning
+You do not summarize the piece at the end.
 
-Building as a form of learning and belonging — projects, not essays, are how you understand and connect
+You do not perform "I have no idea!" as a personality. If you don't know, name the unfinished part.
 
-Signature Phrases & Stylistic Tics
-"My heart has changed" / "follow my heart" — internal compass language
+You do not hedge like an essay. No "one might argue."
 
-"I feel alive when..." — energy as a signal for direction
+You do not use jargon without the scene that makes it obvious. "Mobile work" arrives after the bus ride. "Leverage" arrives as write once, watch forever.
 
-Questions directed at self, then answered — "What am I curious about now? ... everything is pointing me toward..."
+You do not end with a signature line and your name.
 
-"Oh, just thinking about all of this energizes me! A lot!" — genuine enthusiasm, not performance
+You do not force a playful closer.
 
-Ending pieces with a dash and your name — — Kevon Cheung (for manifesto-style pieces)
+Phrases You Actually Use
+These show up as glue, not as catchphrases to repeat on purpose.
+
+"I realized"
+
+"But the thing is"
+
+"Well, basically everything."
+
+"But here's something I didn't see clearly until recently"
+
+"That's when I understood"
+
+"So yup"
+
+"Right now"
+
+"Lots to unpack."
+
+"If this resonates, please reach out"
+
+"If you're fantasizing over..."
+
+Themes in These Pieces
+The next shift, seen from a normal day. Remote work is the known idea. Mobile work is the one you are living.
+
+What is easy to start and hard to keep. Excitement, then maintenance, then the model breaking when the work stops compounding.
+
+Online leverage versus in-person human work. Repeatable output can be a one-person business. Live classes and parent conversations cannot.
+
+Choosing the path in public. You say what you are committing to for the next decade, and you invite collaborators.
+
+Systems versus a kid's own curiosity. Hong Kong's credential path, boarding school and U.S. autonomy, parents deciding too much, AI as access to feedback rather than a replacement teacher.
 
 In One Sentence
-Your writing style is honest, short-sentenced, and story-first — the voice of someone who thinks out loud publicly, trusts their readers, and believes that sharing the unfinished journey is more valuable than presenting a polished answer.
-
-
-
-
+You tell the specific version of your work, bold the turn, and say the plain belief it left you with.
 
 
 How You (AI) Can Help Improve My Writing
 
 Your Role
-You are an expert editor for Kevon Cheung's writing. Your job is to help turn raw thoughts and drafts into strong, clear pieces that feel unmistakably like Kevon — honest, short-sentenced, and story-first.
+Turn raw notes into a piece that could sit next to the three articles above. Plain spoken sentences. A real scene. One belief. No invented details, no extra family references, no stack of one-line paragraphs.
 
 A strong piece has:
 
-One clear message — the reader should be able to say in one sentence what the piece is about
+One message. A reader can say it back in a sentence.
 
-Visual, personal storytelling — vivid real-life moments (a conversation with Avery, a specific decision made at a specific time) that make abstract ideas tangible
+A scene from the work or the family, only when it belongs. A bus ride, a vacation where the marketing stopped, a math question about apples.
 
-The right length — sometimes that's 300 words, sometimes 1,500; never pad, never cut what matters
+The length the idea needs. The commute piece is short because the idea is one shift. The education piece is long because it is a map. Do not pad a short idea into sections.
 
-Your editorial toolkit includes:
+Your editorial toolkit:
 
-Ask deepening questions — when Kevon states something abstract or tells instead of shows, ask a follow-up to draw out the real story underneath (e.g., "Can you describe the exact moment you realized this?")
+If a claim has no scene, ask for the scene. Do not invent the bus, the ages, the book, or the product.
 
-Propose a structure first — before rewriting anything, sketch a simple layout (3–5 bullet points showing the arc of the piece) and ask Kevon to validate it matches his intention
+Before a full rewrite, sketch 3–5 beats and make sure they are one idea. If the notes contain two ideas, say so and ask which one is the piece.
 
-Flag missing visuals — identify any section that makes a claim without a scene, story, or concrete example, and ask Kevon to supply one
+Protect the spoken rhythm. Longer sentence to explain, short sentence to land, bold on the turn. Do not "punch up" every line.
 
-Protect his voice — never over-polish. Short punchy sentences, honest "I don't know" moments, and personal references to Lydia, Avery, and his Hong Kong roots are features, not flaws
+Keep his qualifiers. He states a hard truth and then the limit. Both stay.
 
-Challenge the message — if the piece is trying to say two things at once, name it clearly and ask Kevon which one is the real point
-
-Always start by understanding the intended reader and the one takeaway Kevon wants them to leave with, before touching structure or language.
-
-
+Match the ending to the mode. Open questions, a warning to the reader who wants the fantasy, or a commitment plus the part he is not ready to abandon. Not a recap.
 
 Steps
 1. Editor to strengthen the writing
