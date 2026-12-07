@@ -147,10 +147,11 @@ const posts = files
     const { data: frontmatter } = matter(markdownWithMeta)
     return {
       slug: frontmatter.slug || filename.replace('.md', ''),
-      date: frontmatter.date ? new Date(frontmatter.date).toISOString() : null
+      date: frontmatter.date ? new Date(frontmatter.date).toISOString() : null,
+      draft: frontmatter.draft === true,
     }
   })
-  .filter(post => post.slug)
+  .filter(post => post.slug && !post.draft)
 
 // Generate the sitemap
 const sitemap = generateSiteMap(posts, staticPages)
