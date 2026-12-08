@@ -4,6 +4,7 @@ import matter from 'gray-matter'
 import { marked } from 'marked'
 import Link from 'next/link'
 import Layout from '../components/Layout'
+import SubscribeBox from '../components/SubscribeBox'
 import { getPosts, getTopics } from '../lib/articles'
 import { normalizeTopicSlug } from '../lib/topic-utils'
 
@@ -50,16 +51,7 @@ export default function Post({ content, frontmatter, relatedPosts, topicTitle })
             dangerouslySetInnerHTML={{ __html: content }}
           />
 
-          <div className="mt-8 flex justify-center">
-            <iframe 
-              src="https://kevoncheung.substack.com/embed" 
-              width="480" 
-              height="320" 
-              style={{border: '1px solid #EEE', background: 'white'}} 
-              frameBorder="0" 
-              scrolling="no"
-            />
-          </div>
+          <SubscribeBox className="mt-4 px-6 py-12 sm:px-8" />
         </article>
       </div>
     </Layout>

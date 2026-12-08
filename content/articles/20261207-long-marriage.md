@@ -18,8 +18,8 @@ This gets me thinking: if we want to remain happily married, what do we need to 
 
 What I realize is that making compromises is not that hard. **The hardest part is being completely comfortable with it afterward,** even if deep down you still believe the other option is better.
 
-For me, that's love.
+For me, that's exactly what love is about.
 
-These days, a lot of couples are separated. I don't have the data but I'd guess that a lot of it is because of misaligned values and the unsettling feeling of compromises, which then turns every future discussion into a conflict.
+These days, a lot of couples are separated. I'd guess that a lot of it is because of misaligned values and the unsettling feeling of compromises, which then turns every future discussion into a conflict.
 
 Only when you can make compromises, convince yourself that you're disagreeing but committing, and never hold it as a grudge, will you have a long, happy marriage.
