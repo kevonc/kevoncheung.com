@@ -73,10 +73,18 @@ export default function SubscribeBox({ className = '' }) {
   }
 
   return (
-    <div className={`subscribe-box bg-[#16423c] rounded-xl text-white ${className}`}>
-      <div className="max-w-3xl mx-auto">
-        <h2 className="text-white mt-0 mb-4">Subscribe to bounce ideas with me</h2>
-        <p className="text-lg mb-2">You'll get my <span className="italic">latest ideas, learnings, and even frustrations</span> directly in your inbox. I love connecting over email too.</p>
+    <div className={`subscribe-box ${className}`}>
+      <div className="subscribe-box-inner">
+        <div className="subscribe-author">
+          <img
+            src="/images/kevon.png"
+            alt=""
+            className="subscribe-avatar"
+          />
+          <p className="subscribe-name">Words by Kevon Cheung</p>
+        </div>
+        <h2>Subscribe to hear from me</h2>
+        <p className="subscribe-copy">You'll get my <em>latest ideas and learnings</em> directly in your inbox.</p>
         {subscribeStatus === 'success' ? (
           <p className="subscribe-message" role="status">{subscribeMessage}</p>
         ) : (

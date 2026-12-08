@@ -51,7 +51,7 @@ export default function Post({ content, frontmatter, relatedPosts, topicTitle })
             dangerouslySetInnerHTML={{ __html: content }}
           />
 
-          <SubscribeBox className="mt-4 px-6 py-12 sm:px-8" />
+          <SubscribeBox className="mt-28 px-6 sm:px-8" />
         </article>
       </div>
     </Layout>

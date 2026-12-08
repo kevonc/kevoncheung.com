@@ -57,7 +57,7 @@ export default function Home({ posts, topics, projects, homeContent, homeTitle }
         </div>
 
         {/* Subscription Section */}
-        <SubscribeBox className="-mx-0.6 sm:-mx-6 md:-mx-8 lg:-mx-16 xl:-mx-24 2xl:-mx-32 px-6 sm:px-8 md:px-10 lg:px-16 xl:px-24 2xl:px-32 py-16 mb-24" />
+        <SubscribeBox className="-mx-0.6 sm:-mx-6 md:-mx-8 lg:-mx-16 xl:-mx-24 2xl:-mx-32 px-6 sm:px-8 md:px-10 lg:px-16 xl:px-24 2xl:px-32 mb-24" />
 
         {/* Articles Section */}
         <div className="mb-24">
