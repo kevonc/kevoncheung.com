@@ -854,6 +854,14 @@ summary {
   color: #4b5563;
 }
 
+.course-highlight {
+  background: #ffff54;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  color: inherit;
+  padding: 0 0.12em;
+}
+
 .course-card-meta {
   display: flex;
   align-items: center;
