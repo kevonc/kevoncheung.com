@@ -108,13 +108,99 @@
   }
 
   .prose blockquote {
-    @apply border-l-4 border-green-700 pl-6 py-4 my-8 bg-green-50/50 rounded-r-lg italic text-gray-700;
-    font-size: 1.125rem;
-    line-height: 1.75rem;
+    position: relative;
+    margin: 3rem 0 2.25rem;
+    border: 1px solid #d7e5df;
+    border-radius: 1.15rem;
+    background:
+      radial-gradient(18rem 7rem at 2.75rem 0, rgba(255, 255, 255, 0.95), transparent 72%),
+      linear-gradient(180deg, #f7faf8 0%, #e7f0ec 100%);
+    box-shadow: 0 16px 34px -26px rgba(22, 66, 60, 0.55);
+    padding: 1.65rem 1.45rem 1.35rem;
+    color: #1a3c36;
+    font-family: var(--font-archivo), Georgia, serif;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 1.22rem;
+    line-height: 1.5;
+    letter-spacing: -0.011em;
+    quotes: none;
+  }
+
+  .prose blockquote::before {
+    content: "\201C";
+    position: absolute;
+    top: -1.2rem;
+    left: 1.15rem;
+    color: #1c564c;
+    font-family: var(--font-archivo), Georgia, serif;
+    font-size: 5.1rem;
+    font-weight: 700;
+    line-height: 1;
+  }
+
+  .prose blockquote::after {
+    content: none;
   }
 
   .prose blockquote p {
-    @apply mb-2 last:mb-0;
+    margin: 0 0 0.95rem;
+    color: #1a3c36;
+    font-family: inherit;
+    font-size: inherit;
+    font-weight: inherit;
+    font-style: normal;
+    line-height: inherit;
+    letter-spacing: inherit;
+  }
+
+  .prose blockquote p:last-child {
+    margin-bottom: 0;
+  }
+
+  .prose blockquote p::before,
+  .prose blockquote p::after {
+    content: none;
+  }
+
+  .prose blockquote strong {
+    color: #12332e;
+    font-weight: 700;
+  }
+
+  .prose blockquote em {
+    display: inline;
+    margin: 0;
+    color: inherit;
+    font-size: inherit;
+    font-style: italic;
+    text-align: inherit;
+  }
+
+  .prose blockquote a {
+    color: #1c564c;
+    text-decoration: underline;
+    text-decoration-color: rgba(28, 86, 76, 0.4);
+    text-underline-offset: 0.18em;
+  }
+
+  .prose blockquote a:hover {
+    color: #16423c;
+  }
+
+  @media (max-width: 640px) {
+    .prose blockquote {
+      margin-top: 2.65rem;
+      padding: 1.45rem 1.1rem 1.15rem;
+      border-radius: 1rem;
+      font-size: 1.12rem;
+    }
+
+    .prose blockquote::before {
+      top: -1rem;
+      left: 0.9rem;
+      font-size: 4.15rem;
+    }
   }
 
   .prose em {
