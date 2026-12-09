@@ -16,7 +16,9 @@ I mean, interests are the easiest ones. You each simply go do your own activitie
 
 This gets me thinking: if we want to remain happily married, what do we need to do?
 
-What I realize is that making compromises is not that hard. **The hardest part is being completely comfortable with it afterward,** even if deep down you still believe the other option is better.
+What I realize is that making compromises is not that hard.
+
+> The hardest part is being completely comfortable with it afterward, even if deep down you still believe the other option is better.
 
 For me, that's exactly what love is about.
 
