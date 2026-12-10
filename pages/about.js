@@ -25,7 +25,7 @@ export default function About({ content, frontmatter, introHtml }) {
         
         <div className="prose prose-lg max-w-none mt-16">
           <h2>📩 Contact</h2>
-          <p>If you want to reach out to me, you can write to k@kevoncheung.com.</p>
+          <p>If you want to reach out to me, you can write to kevon.cheung@gmail.com.</p>
         </div>
       </div>
     </Layout>

@@ -17,7 +17,7 @@ I'm adding and revising this playbook as we go.
 
 I hope this playbook helps parents like you!
 
-If you start to write your parenting playbook, please let me know at [k@kevoncheung.com](mailto:k@kevoncheung.com)!
+If you start to write your parenting playbook, please let me know at [kevon.cheung@gmail.com](mailto:kevon.cheung@gmail.com)!
 
 ![Kevon's and Lydia's Parenting Playbook](/images/projects/parenting-playbook.png)
 
