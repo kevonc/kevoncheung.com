@@ -1,4 +1,6 @@
 import Layout from '../components/Layout'
+import PageHero from '../components/PageHero'
+import LifeTimeline from '../components/LifeTimeline'
 import Appearances from '../components/Appearances'
 import fs from 'fs'
 import path from 'path'
@@ -9,13 +11,11 @@ export default function About({ content, frontmatter, introHtml }) {
   return (
     <Layout title={frontmatter.page_title}>
       <div className="max-w-3xl mx-auto">
-        <header className="articles-hero">
-          <h1>{frontmatter.h1_title}</h1>
-          <p
-            className="articles-intro"
-            dangerouslySetInnerHTML={{ __html: introHtml }}
-          />
-        </header>
+        <PageHero
+          title={frontmatter.h1_title}
+          introHtml={introHtml}
+        />
+        <LifeTimeline items={frontmatter.timeline} />
         <div 
           className="prose prose-lg max-w-none"
           dangerouslySetInnerHTML={{ __html: content }}

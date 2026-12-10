@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import Layout from '../../components/Layout'
+import { ScribbleTitle } from '../../components/PageHero'
 import { getPosts, getTopics } from '../../lib/articles'
 
 export default function Topic({ posts, topic }) {
@@ -10,7 +11,7 @@ export default function Topic({ posts, topic }) {
     >
       <div className="max-w-2xl mx-auto">
         <p className="text-sm font-semibold uppercase tracking-widest text-green-800 mb-3">Article collection</p>
-        <h1>{topic.title}</h1>
+        <h1><ScribbleTitle>{topic.title}</ScribbleTitle></h1>
         <p className="text-xl text-gray-600 leading-relaxed">
           There {posts.length === 1 ? 'is' : 'are'} {posts.length} {posts.length === 1 ? 'article' : 'articles'} in this collection.
           Click one to start reading.

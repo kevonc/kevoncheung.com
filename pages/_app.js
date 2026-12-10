@@ -39,6 +39,7 @@ function MyApp({ Component, pageProps }) {
     // Make all article content links open in new tab
     const articleLinks = document.querySelectorAll('.prose a');
     articleLinks.forEach(link => {
+      if (link.closest('[data-same-tab]')) return;
       if (!link.hasAttribute('target')) {
         link.setAttribute('target', '_blank');
         link.setAttribute('rel', 'noopener noreferrer');

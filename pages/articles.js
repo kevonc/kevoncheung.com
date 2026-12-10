@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import Layout from '../components/Layout'
+import PageHero from '../components/PageHero'
 import { getPosts, getTopics } from '../lib/articles'
 
 export default function Articles({ posts, topics }) {
@@ -11,11 +12,10 @@ export default function Articles({ posts, topics }) {
   return (
     <Layout title="Articles">
       <div className="max-w-3xl mx-auto">
-        <header className="articles-hero">
-          <h1>Articles</h1>
-          <p className="articles-intro">
-            Lessons from building, teaching, marketing, and figuring out a meaningful life along the way.
-          </p>
+        <PageHero
+          title="Articles"
+          intro="Lessons from building, teaching, marketing, and figuring out a meaningful life along the way."
+        >
           <nav className="articles-topics" aria-label="Article categories">
             <span className="articles-topics-label">Browse topics</span>
             {topics.map((topic) => (
@@ -28,7 +28,7 @@ export default function Articles({ posts, topics }) {
               </Link>
             ))}
           </nav>
-        </header>
+        </PageHero>
 
         <section aria-labelledby="all-articles-heading">
           <div className="articles-list-heading">

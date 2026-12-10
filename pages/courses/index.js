@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import Layout from '../../components/Layout'
+import PageHero from '../../components/PageHero'
 import { getCourses } from '../../lib/courses'
 
 function Scribble() {
@@ -49,9 +50,7 @@ export default function Courses({ courses }) {
   return (
     <Layout title="Courses" metaDescription="Courses by Kevon Cheung.">
       <div className="max-w-3xl mx-auto">
-        <header className="articles-hero">
-          <h1>Courses</h1>
-        </header>
+        <PageHero title="Courses" />
         <div className="course-library">
           {courses.map((course) => (
             <CourseCard key={course.slug} course={course} />

@@ -42,6 +42,7 @@ export default function Home({ posts, topics, projects, homeContent, homeTitle }
             </div>
             <div 
               className="space-y-6 text-lg prose"
+              data-same-tab
               dangerouslySetInnerHTML={{ __html: homeContent }}
             />
             <SocialLinks className="clear-both xl:clear-none" />
@@ -95,7 +96,7 @@ export default function Home({ posts, topics, projects, homeContent, homeTitle }
             <div className="space-y-4">
               {projects.map((project) => (
                 <article key={project.title} className="group">
-                  <a href={project.link} target="_blank" rel="noopener noreferrer" className="flex flex-col md:flex-row gap-3 md:gap-6 no-underline">
+                  <a href={project.link} className="flex flex-col md:flex-row gap-3 md:gap-6 no-underline">
                     <div className="w-full md:w-[284px] h-[160px] shrink-0 rounded-lg overflow-hidden bg-gray-100">
                       <img 
                         src={project.image} 

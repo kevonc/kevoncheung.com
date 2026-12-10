@@ -3,6 +3,58 @@ h1_title: About
 page_title: About
 meta_description: About Kevon Cheung - educator, founder, and GirlDad helping kids learn and grow
 intro: Education, family, and the dots that connect everything I care about.
+timeline:
+  - year: "1990"
+    title: Hong Kong
+    detail: Born and grew up here.
+  - year: "2003"
+    title: The Internet
+    detail: Tinkered a lot and built websites serving thousands of people.
+  - year: "2005"
+    title: The U.S.
+    detail: At 15, hopped on a plane by myself.
+    note: cried at the gate. Oops
+  - year: "2008"
+    title: Tabor Academy
+    href: https://www.taboracademy.org/
+    detail: Did high school at this boarding school "School by the Sea".
+  - year: "2012"
+    title: Babson College
+    href: https://babson.edu/
+    detail: Majored in entrepreneurship and finance. Love it!
+  - year: "2013"
+    title: New York
+    detail: Lived there for 3 months picking up coding.
+  - year: "2014"
+    title: Singapore
+    detail: Got my first job as a software engineer and moved there in 4 days.
+  - year: "2015"
+    title: Kids' coding school
+    detail: Operated it across Asia.
+  - year: "2019"
+    title: Lydia
+    detail: Got married.
+    note: highlight of my life!
+  - year: "2020"
+    title: Writing online
+    detail: Ran a software company and started writing openly.
+  - year: "2021"
+    title: Advocating Build in Public
+    href: https://publiclab.co/build-in-public
+    detail: Became known for this term. Also had Avery.
+  - year: "2022"
+    title: Find Joy in Chaos
+    href: https://findjoyinchaos.com/
+    detail: Wrote and published my first book.
+  - year: "2023"
+    title: Dad of 2 girls!
+    detail: Had Audrey.
+  - year: "2024"
+    title: Mentoring kids
+    detail: Character, confidence, and spotlight.
+  - year: "2026"
+    title: Dad of a dog!
+    detail: Got a westie dog named Bestie. First in my life.
 appearances:
   - title: "$12k/month from Monetizing a Twitter Audience - Careers 2.0"
     description: ""
@@ -34,24 +86,6 @@ appearances:
     link: "https://open.spotify.com/episode/2xraYf4YxWULeuHWCzYfTI?si=8db86668087f4483"
     date: "2023-11-03"
 ---
-
-## Life in a glance: my timeline
-
-- **1990:** born & grew up in Hong Kong
-- **2003:** tinkered a lot with the Internet and built websites serving thousands of people
-- **2005:** at 15, hopped on a plane to the U.S. by myself
-- **2008:** did high school at a boarding school called [Tabor Academy](https://www.taboracademy.org/)
-- **2012:** did college at [Babson College](https://babson.edu/), majored in entrepreneurship and finance
-- **2013:** lived in New York for 3 months picking up coding
-- **2014:** got my first job as a software engineer and moved to Singapore within 4 days
-- **2015:** ran a kids' coding school across Asia
-- **2019:** got married to Lydia
-- **2020:** ran a software company and started writing openly online
-- **2021:** had a baby and became known for a term called "[Build in Public](https://publiclab.co/build-in-public)"
-- **2022:** wrote and published my first book, "[Find Joy in Chaos](https://findjoyinchaos.com/)"
-- **2023:** had another baby
-- **2024:** started mentoring kids on character, confidence, and spotlight
-- **2026:** got a westie dog (first in my life)
 
 ## I care about education
 
