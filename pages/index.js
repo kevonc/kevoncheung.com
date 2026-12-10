@@ -45,7 +45,7 @@ export default function Home({ posts, topics, projects, homeContent, homeTitle }
               data-same-tab
               dangerouslySetInnerHTML={{ __html: homeContent }}
             />
-            <SocialLinks className="clear-both xl:clear-none" />
+            <SocialLinks className="clear-both mt-2 xl:clear-none" />
           </div>
 
           <div className="hidden w-full max-w-[640px] mx-auto mt-10 aspect-[4/3] rounded-2xl overflow-hidden shrink-0 xl:block xl:w-[340px] xl:mx-0 xl:mt-0 xl:aspect-[3/4]">

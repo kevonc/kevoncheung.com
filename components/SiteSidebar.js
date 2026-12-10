@@ -15,7 +15,7 @@ function Icon({ type }) {
     now: <><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></>,
     work: <><rect x="3" y="7" width="18" height="13" rx="2" /><path d="M8 7V4h8v3M3 12h18" /></>,
     articles: <><path d="M5 3h11l3 3v15H5z" /><path d="M8 9h8M8 13h8M8 17h5" /></>,
-    arrow: <><path d="M7 17 17 7M8 7h9v9" /></>,
+    pen: <><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" /><path d="m15 5 4 4" /></>,
     course: <><path d="M4 6h16v12H4z" /><path d="m10 9 5 3-5 3z" /></>,
     book: <><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" /><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" /></>,
   }
@@ -27,11 +27,21 @@ function Icon({ type }) {
   )
 }
 
+function BorderSnake() {
+  return (
+    <svg className="sidebar-snake" aria-hidden="true">
+      <rect className="sidebar-snake-tail" pathLength="100" />
+      <rect className="sidebar-snake-body" pathLength="100" />
+      <rect className="sidebar-snake-head" pathLength="100" />
+    </svg>
+  )
+}
+
 function NavLink({ href, icon, children, external = false, onNavigate }) {
   const router = useRouter()
   const active = href === '/' ? router.pathname === '/' : router.asPath.startsWith(href)
   const className = `sidebar-link${active ? ' is-active' : ''}`
-  const content = <><Icon type={icon} /><span>{children}</span>{external && <Icon type="arrow" />}</>
+  const content = <><BorderSnake /><Icon type={icon} /><span>{children}</span></>
 
   if (external) {
     return <a href={href} className={className} target="_blank" rel="noopener noreferrer">{content}</a>
@@ -74,6 +84,7 @@ export default function SiteSidebar({ isOpen, onClose, activeTopicSlug }) {
                   className={`sidebar-topic${active ? ' is-active' : ''}`}
                   onClick={onClose}
                 >
+                  <BorderSnake />
                   <span className="sidebar-topic-mark" />
                   {topic.title}
                 </Link>
@@ -83,7 +94,7 @@ export default function SiteSidebar({ isOpen, onClose, activeTopicSlug }) {
 
           <div className="sidebar-group">
             <p className="sidebar-label">Resources</p>
-            <NavLink href="https://publiclab.kit.com/5d4ee839e8" icon="arrow" external>Newsletter</NavLink>
+            <NavLink href="https://publiclab.kit.com/5d4ee839e8" icon="pen" external>Newsletter</NavLink>
             <NavLink href="/courses" icon="course" onNavigate={onClose}>Courses</NavLink>
             <NavLink href="/parenting-playbook" icon="book" onNavigate={onClose}>Parenting Playbook</NavLink>
           </div>

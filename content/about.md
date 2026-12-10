@@ -36,7 +36,7 @@ timeline:
     detail: Got married.
     note: highlight of my life!
   - year: "2020"
-    title: Writing online
+    title: Tech startup
     detail: Ran a software company and started writing openly.
   - year: "2021"
     title: Advocating Build in Public
