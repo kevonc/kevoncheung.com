@@ -1279,9 +1279,33 @@ summary {
   color: #fff;
 }
 
+.lesson-row-title {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.4rem;
+}
+
+.lesson-check {
+  flex: none;
+  width: 0.9rem;
+  height: 0.9rem;
+  margin-top: 0.15rem;
+  fill: none;
+  stroke: #166534;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
 .article-panel-link.is-done {
   color: #9ca3af;
   font-weight: 500;
+}
+
+.article-panel-link.is-done .lesson-row-title span {
+  text-decoration: line-through;
+  text-decoration-thickness: 1.5px;
+  text-decoration-color: #9ca3af;
 }
 
 .article-panel-link.is-done .lesson-meta {
@@ -1289,8 +1313,10 @@ summary {
   font-weight: 650;
 }
 
-.article-panel-link.is-done.is-active {
-  color: #16423c;
+.article-panel-link.is-done.is-active,
+.article-panel-link.is-done:hover {
+  color: #9ca3af;
+  background: #f3f4f6;
 }
 
 .course-panel-tools {
@@ -1454,7 +1480,11 @@ summary {
 }
 
 .course-notes-body {
-  white-space: pre-wrap;
+  max-width: 40rem;
+}
+
+.course-notes .course-lesson-nav {
+  margin-top: 2.25rem;
 }
 
 .article-follow {

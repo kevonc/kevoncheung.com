@@ -82,7 +82,7 @@ export default function SiteSidebar({ isOpen, onClose, activeTopicSlug }) {
 
           <div className="sidebar-group">
             <p className="sidebar-label">Resources</p>
-            <NavLink href="https://kevoncheung.substack.com/" icon="arrow" external>Newsletter</NavLink>
+            <NavLink href="https://publiclab.kit.com/5d4ee839e8" icon="arrow" external>Newsletter</NavLink>
             <NavLink href="/courses" icon="course" onNavigate={onClose}>Courses</NavLink>
           </div>
         </nav>

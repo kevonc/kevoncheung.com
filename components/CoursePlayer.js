@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
+import { renderMarkdown } from '../lib/marks'
 import {
   readCourseProgress,
   rememberLesson,
@@ -72,7 +73,14 @@ function LessonList({ course, lesson, done, hideDone }) {
                     className={`article-panel-link${current ? ' is-active' : ''}${isDone ? ' is-done' : ''}`}
                     aria-current={current ? 'page' : undefined}
                   >
-                    <span>{item.title}</span>
+                    <span className="lesson-row-title">
+                      {isDone && (
+                        <svg className="lesson-check" viewBox="0 0 16 16" aria-hidden="true">
+                          <path d="M3.2 8.4 6.4 11.6 12.8 4.6" />
+                        </svg>
+                      )}
+                      <span>{item.title}</span>
+                    </span>
                     <span className="lesson-meta">{isDone ? 'Done' : `Lesson ${item.episode}`}</span>
                   </Link>
                 </li>
@@ -143,6 +151,40 @@ export function CourseModulePanel({ course, lesson }) {
   )
 }
 
+function LessonNav({ course, lesson, next, isDone }) {
+  return (
+    <div className="course-lesson-nav">
+      <div className="course-done-actions">
+        {isDone ? (
+          <div className="course-done-split">
+            <span className="course-done-split-status">Lesson done</span>
+            <button
+              type="button"
+              className="course-done-split-undo"
+              onClick={() => setLessonDone(course.slug, lesson.slug, false)}
+            >
+              Undo
+            </button>
+          </div>
+        ) : (
+          <button
+            type="button"
+            className="course-nav-button"
+            onClick={() => setLessonDone(course.slug, lesson.slug, true)}
+          >
+            Mark lesson done
+          </button>
+        )}
+      </div>
+      {next && (
+        <Link href={lessonHref(course.slug, next.slug)} className="course-nav-button course-nav-button-next">
+          Next
+        </Link>
+      )}
+    </div>
+  )
+}
+
 export default function CoursePlayer({ course, lesson, next }) {
   const { done } = useCourseProgress(course.slug)
   const isDone = done.includes(lesson.slug)
@@ -167,40 +209,16 @@ export default function CoursePlayer({ course, lesson, next }) {
         />
       </div>
 
-      <div className="course-lesson-nav">
-        <div className="course-done-actions">
-          {isDone ? (
-            <div className="course-done-split">
-              <span className="course-done-split-status">Lesson done</span>
-              <button
-                type="button"
-                className="course-done-split-undo"
-                onClick={() => setLessonDone(course.slug, lesson.slug, false)}
-              >
-                Undo
-              </button>
-            </div>
-          ) : (
-            <button
-              type="button"
-              className="course-nav-button"
-              onClick={() => setLessonDone(course.slug, lesson.slug, true)}
-            >
-              Mark lesson done
-            </button>
-          )}
-        </div>
-        {next && (
-          <Link href={lessonHref(course.slug, next.slug)} className="course-nav-button course-nav-button-next">
-            Next
-          </Link>
-        )}
-      </div>
+      <LessonNav course={course} lesson={lesson} next={next} isDone={isDone} />
 
       {notes && (
         <section className="course-notes" aria-labelledby="course-notes-heading">
           <h2 id="course-notes-heading">Read this lesson</h2>
-          <div className="course-notes-body">{notes}</div>
+          <div
+            className="course-notes-body prose"
+            dangerouslySetInnerHTML={{ __html: renderMarkdown(notes) }}
+          />
+          <LessonNav course={course} lesson={lesson} next={next} isDone={isDone} />
         </section>
       )}
     </div>
