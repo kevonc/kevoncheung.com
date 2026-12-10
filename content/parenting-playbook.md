@@ -1,8 +1,8 @@
 ---
-h1_title: Kevon's and Lydia's Parenting Playbook
+h1_title: Our Parenting Playbook
 page_title: Parenting Playbook
 meta_description: Guiding principles for raising Avery and Audrey with intention — from language learning and cultural awareness to managing feelings as a family.
-intro: Hey there! My wife and I are both educators at heart, so we spend a lot of time thinking about raising our two daughters, Avery (2021) and Audrey (2023).
+intro: Hey there! My wife, Lydia, and I are both educators at heart, so we spend a lot of time thinking about raising our two daughters, Avery (2021) and Audrey (2023).
 ---
 
 As a writer, I started jotting down parenting notes since Avery was born.

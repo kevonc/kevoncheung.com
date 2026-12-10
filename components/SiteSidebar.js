@@ -17,6 +17,7 @@ function Icon({ type }) {
     articles: <><path d="M5 3h11l3 3v15H5z" /><path d="M8 9h8M8 13h8M8 17h5" /></>,
     arrow: <><path d="M7 17 17 7M8 7h9v9" /></>,
     course: <><path d="M4 6h16v12H4z" /><path d="m10 9 5 3-5 3z" /></>,
+    book: <><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" /><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" /></>,
   }
 
   return (
@@ -84,6 +85,7 @@ export default function SiteSidebar({ isOpen, onClose, activeTopicSlug }) {
             <p className="sidebar-label">Resources</p>
             <NavLink href="https://publiclab.kit.com/5d4ee839e8" icon="arrow" external>Newsletter</NavLink>
             <NavLink href="/courses" icon="course" onNavigate={onClose}>Courses</NavLink>
+            <NavLink href="/parenting-playbook" icon="book" onNavigate={onClose}>Parenting Playbook</NavLink>
           </div>
         </nav>
       </aside>
