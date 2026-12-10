@@ -2,9 +2,9 @@
 title: Hey! I'm Kevon 👋
 ---
 
-I'm a dad, storytelling educator, and [[circle:education consultant]].
+I'm a dad, storytelling educator, and **education consultant**.
 
-My life path ran through entrepreneurship, software, and espeically education. These days I spend most of my time at <a href="http://www.shangnancyfriends.com/?l=en-us&ref=kevoncheung">Shang NancyFriends</a> helping [[line:kids lift their character and confidence]] and guiding families toward [[line:top U.S. boarding schools]].
+My life path ran through entrepreneurship, software, and espeically education. These days I spend most of my time at <a href="http://www.shangnancyfriends.com/?l=en-us&ref=kevoncheung">Shang NancyFriends</a> helping **kids lift their character and confidence** and guiding families toward **top U.S. boarding schools.**
 
 Previously, I spent years running a kids' coding school, building a software startup, and teaching entrepreneurs how to share creatively and openly. As for AI, I believe AI will change how we learn forever, and I love to use it to create meaningful learning experiences for my students. Read <a href="https://publiclab.co/manifesto">my manifesto on the future of education here</a>.
 
