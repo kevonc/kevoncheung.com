@@ -3,7 +3,7 @@ import Appearances from '../components/Appearances'
 import fs from 'fs'
 import path from 'path'
 import matter from 'gray-matter'
-import { marked } from 'marked'
+import { renderInline, renderMarkdown } from '../lib/marks'
 
 export default function About({ content, frontmatter, introHtml }) {
   return (
@@ -35,8 +35,8 @@ export default function About({ content, frontmatter, introHtml }) {
 export async function getStaticProps() {
   const markdownWithMeta = fs.readFileSync(path.join('content', 'about.md'), 'utf-8')
   const { data: frontmatter, content } = matter(markdownWithMeta)
-  const htmlContent = marked(content)
-  const introHtml = marked.parseInline(frontmatter.intro)
+  const htmlContent = renderMarkdown(content)
+  const introHtml = renderInline(frontmatter.intro)
 
   return {
     props: {

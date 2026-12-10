@@ -1,5 +1,5 @@
 import '../styles/globals.css'
-import { Archivo } from 'next/font/google'
+import { Archivo, Caveat } from 'next/font/google'
 import localFont from 'next/font/local'
 import { useEffect } from 'react'
 import GoogleAnalytics from '../components/GoogleAnalytics'
@@ -8,6 +8,13 @@ const archivo = Archivo({
   subsets: ['latin'],
   display: 'swap',
   variable: '--font-archivo',
+})
+
+const caveat = Caveat({
+  subsets: ['latin'],
+  display: 'swap',
+  weight: ['500', '600'],
+  variable: '--font-caveat',
 })
 
 const googleSans = localFont({
@@ -42,7 +49,7 @@ function MyApp({ Component, pageProps }) {
   return (
     <>
       <GoogleAnalytics />
-      <div className={`${archivo.variable} ${googleSans.variable} ${googleSans.className}`}>
+      <div className={`${archivo.variable} ${caveat.variable} ${googleSans.variable} ${googleSans.className}`}>
         <Component {...pageProps} />
       </div>
     </>

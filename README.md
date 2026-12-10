@@ -34,6 +34,17 @@ Content Management System:
 1. Create a new markdown file in the `content/articles` folder
 2. git add, git commit, git push
 
+## Text highlights
+
+In article markdown, wrap a short phrase to mark it. These work best on a few words, not a whole sentence.
+
+- Circle: `[[circle:SUNA]]`
+- Underline: `[[line:Skipped uni to build]]`
+- Underline with a note: `[[note:yes, really|now free for everyone.]]`
+- Yellow marker: `[[mark:now free for everyone]]`
+
+The note is the little handwritten label, then a `|`, then the words that get the line. The label sits after that phrase, and the next line starts after it. Circle and underline are bright green. The marker is yellow.
+
 ## How to run
 
 ```bash

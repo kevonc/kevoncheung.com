@@ -82,7 +82,7 @@ export default function Layout({
           <main className="page-content">{children}</main>
 
           <footer className="site-footer">
-            <p>© {new Date().getFullYear()} Kevon Cheung. Let&apos;s connect.</p>
+            <p>© {new Date().getFullYear()} Kevon Cheung.</p>
             <SocialLinks className="mb-8 md:mb-0" />
           </footer>
         </div>

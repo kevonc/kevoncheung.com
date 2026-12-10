@@ -81,7 +81,13 @@ export default function SubscribeBox({ className = '' }) {
             alt=""
             className="subscribe-avatar"
           />
-          <p className="subscribe-name">Words by Kevon Cheung</p>
+          <p className="subscribe-name">
+            <svg className="subscribe-arrow" viewBox="0 0 36 18" aria-hidden="true">
+              <path d="M33.5 8.2C22 7.2 14.5 10.4 5.8 9.1" />
+              <path d="M11.2 4.4 5.2 9.1l6.4 5.2" />
+            </svg>
+            Words by Kevon Cheung
+          </p>
         </div>
         <h2>Subscribe to hear from me</h2>
         <p className="subscribe-copy">You'll get my <em>latest ideas and learnings</em> directly in your inbox.</p>

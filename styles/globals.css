@@ -108,35 +108,32 @@
   }
 
   .prose blockquote {
-    position: relative;
-    margin: 3rem 0 2.25rem;
-    border: 1px solid #d7e5df;
-    border-radius: 1.15rem;
-    background:
-      radial-gradient(18rem 7rem at 2.75rem 0, rgba(255, 255, 255, 0.95), transparent 72%),
-      linear-gradient(180deg, #f7faf8 0%, #e7f0ec 100%);
-    box-shadow: 0 16px 34px -26px rgba(22, 66, 60, 0.55);
-    padding: 1.65rem 1.45rem 1.35rem;
-    color: #1a3c36;
-    font-family: var(--font-archivo), Georgia, serif;
+    margin: 2.25rem 0;
+    border: 1px solid rgba(28, 86, 76, 0.28);
+    border-radius: 1.25rem;
+    background: transparent;
+    box-shadow: none;
+    padding: 1.05rem 1.3rem 1.15rem;
+    color: #1f2937;
+    font-family: inherit;
     font-style: normal;
-    font-weight: 500;
-    font-size: 1.22rem;
-    line-height: 1.5;
-    letter-spacing: -0.011em;
+    font-weight: 450;
+    font-size: 1.1875rem;
+    line-height: 1.65;
+    letter-spacing: 0;
     quotes: none;
   }
 
   .prose blockquote::before {
     content: "\201C";
-    position: absolute;
-    top: -1.2rem;
-    left: 1.15rem;
+    display: block;
+    margin: 0 0 0.35rem;
     color: #1c564c;
     font-family: var(--font-archivo), Georgia, serif;
-    font-size: 5.1rem;
-    font-weight: 700;
-    line-height: 1;
+    font-size: 2.85rem;
+    font-weight: 650;
+    font-style: normal;
+    line-height: 0.7;
   }
 
   .prose blockquote::after {
@@ -144,8 +141,8 @@
   }
 
   .prose blockquote p {
-    margin: 0 0 0.95rem;
-    color: #1a3c36;
+    margin: 0 0 0.85rem;
+    color: inherit;
     font-family: inherit;
     font-size: inherit;
     font-weight: inherit;
@@ -164,8 +161,8 @@
   }
 
   .prose blockquote strong {
-    color: #12332e;
-    font-weight: 700;
+    color: #111827;
+    font-weight: 650;
   }
 
   .prose blockquote em {
@@ -190,16 +187,13 @@
 
   @media (max-width: 640px) {
     .prose blockquote {
-      margin-top: 2.65rem;
-      padding: 1.45rem 1.1rem 1.15rem;
+      padding: 0.95rem 1rem 1.05rem;
       border-radius: 1rem;
-      font-size: 1.12rem;
+      font-size: 1.125rem;
     }
 
     .prose blockquote::before {
-      top: -1rem;
-      left: 0.9rem;
-      font-size: 4.15rem;
+      font-size: 2.5rem;
     }
   }
 
@@ -940,12 +934,85 @@ summary {
   color: #4b5563;
 }
 
-.course-highlight {
-  background: #ffff54;
+.mark {
+  color: inherit;
+  background: transparent;
+}
+
+.mark-circle,
+.mark-line,
+.mark-highlight {
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;
-  color: inherit;
+}
+
+.mark-circle {
+  position: relative;
+  display: inline-block;
+  z-index: 0;
+  margin: 0 0.2em;
   padding: 0 0.12em;
+}
+
+.mark-circle::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: -0.45em;
+  right: -0.4em;
+  top: -0.55em;
+  bottom: -0.42em;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100%25' height='100%25' viewBox='0 0 200 80' fill='none' preserveAspectRatio='none'%3E%3Cpath d='M8 42C6 14 28 5 100 8c72-3 94 8 94 32 2 26-24 36-94 34C28 76 4 64 8 42' stroke='%2312c15a' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+  pointer-events: none;
+}
+
+.mark-line {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 0.12em;
+}
+
+.mark-scribble {
+  position: absolute;
+  left: -0.06em;
+  bottom: -0.02em;
+  width: calc(100% + 0.14em);
+  height: 0.42em;
+  overflow: visible;
+  fill: none;
+  stroke: #12c15a;
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+  pointer-events: none;
+}
+
+.mark-with-note {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.mark-note-label {
+  display: inline-block;
+  margin-left: 0.4em;
+  color: #12c15a;
+  font-family: var(--font-caveat), cursive;
+  font-size: 1.15rem;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+  transform: rotate(-6deg);
+  transform-origin: left center;
+}
+
+.mark-highlight {
+  background-color: transparent;
+  background-image: linear-gradient(102deg, transparent 0.15em, #fff4ae 0.35em, #ffe14a 42%, #fff6bf 100%);
+  background-repeat: no-repeat;
+  background-position: 0 0.62em;
+  background-size: 100% 0.58em;
+  padding: 0 0.08em;
 }
 
 .course-card-meta {
@@ -1390,14 +1457,18 @@ summary {
   white-space: pre-wrap;
 }
 
+.article-follow {
+  margin: 1rem 0 6.25rem;
+  font-size: 1.125rem;
+  line-height: 1.75;
+}
+
 .subscribe-box {
   position: relative;
-  border-radius: 1.15rem;
-  background:
-    radial-gradient(26rem 8rem at 6.5rem 0, rgba(255, 255, 255, 0.08), transparent 70%),
-    linear-gradient(180deg, #1c564c 0%, #16423c 8rem);
+  border-radius: 1.25rem;
+  background: #16423c;
   color: #fff;
-  box-shadow: 0 22px 44px -30px rgba(15, 42, 38, 0.7);
+  box-shadow: none;
   padding-top: 0.85rem;
   padding-bottom: 3.25rem;
 }
@@ -1406,13 +1477,14 @@ summary {
   position: relative;
   max-width: 48rem;
   margin: 0 auto;
+  padding-top: 4.35rem;
 }
 
 .subscribe-author {
-  display: flex;
-  align-items: center;
-  min-height: 2.7rem;
-  padding-left: 8.55rem;
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 0;
 }
 
 .subscribe-avatar {
@@ -1420,13 +1492,14 @@ summary {
   left: 0;
   top: -4.35rem;
   width: 7.25rem;
+  max-width: none;
   height: 7.25rem;
-  border: 4px solid #fff;
+  border: 2px solid #fff;
   border-radius: 999px;
   object-fit: cover;
   object-position: center 16%;
   background: #123832;
-  box-shadow: 0 12px 26px rgba(10, 28, 24, 0.28);
+  box-shadow: none;
 }
 
 .subscribe-name,
@@ -1434,16 +1507,37 @@ summary {
   margin: 0;
 }
 
+.subscribe-arrow {
+  display: inline-block;
+  width: 1.85rem;
+  height: 0.95rem;
+  margin-right: 0.4rem;
+  overflow: visible;
+  vertical-align: 0.08rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
 .subscribe-name {
-  font-family: var(--font-archivo);
-  font-size: 1.2rem;
-  font-weight: 700;
-  line-height: 1.2;
-  color: #fff;
+  position: absolute;
+  left: 7.85rem;
+  top: -4.05rem;
+  color: #16423c;
+  font-family: var(--font-caveat), cursive;
+  font-size: 1.9rem;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  transform: rotate(-2deg);
+  transform-origin: left center;
 }
 
 .subscribe-box h2 {
-  margin: 1.35rem 0 0.7rem;
+  margin: 0 0 0.7rem;
   color: #fff;
   font-size: 1.85rem;
   line-height: 1.15;
@@ -1498,6 +1592,33 @@ summary {
 }
 
 @media (max-width: 640px) {
+  .article-follow {
+    margin-bottom: 5.25rem;
+  }
+
+  .subscribe-arrow {
+    width: 1.35rem;
+    height: 0.7rem;
+    margin-right: 0.28rem;
+    stroke-width: 1.9;
+  }
+
+  .subscribe-name {
+    left: 5.85rem;
+    top: -3.25rem;
+    font-size: 1.45rem;
+  }
+
+  .subscribe-avatar {
+    top: -3.35rem;
+    width: 5.35rem;
+    height: 5.35rem;
+  }
+
+  .subscribe-box-inner {
+    padding-top: 3.15rem;
+  }
+
   .subscribe-form {
     flex-direction: column;
     align-items: stretch;

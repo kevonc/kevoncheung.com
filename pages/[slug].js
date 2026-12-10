@@ -1,7 +1,7 @@
 import fs from 'fs'
 import path from 'path'
 import matter from 'gray-matter'
-import { marked } from 'marked'
+import { renderMarkdown } from '../lib/marks'
 import Link from 'next/link'
 import Layout from '../components/Layout'
 import SubscribeBox from '../components/SubscribeBox'
@@ -47,11 +47,13 @@ export default function Post({ content, frontmatter, relatedPosts, topicTitle })
           </header>
 
           <div 
-            className="prose mb-16"
+            className="prose"
             dangerouslySetInnerHTML={{ __html: content }}
           />
 
-          <SubscribeBox className="mt-28 px-6 sm:px-8" />
+          <p className="article-follow">If you like what I share, here's how you can follow:</p>
+
+          <SubscribeBox className="px-6 sm:px-8" />
         </article>
       </div>
     </Layout>
@@ -94,7 +96,7 @@ export async function getStaticProps({ params: { slug } }) {
   const metaImage = typeof frontmatter.meta_image === 'string' && frontmatter.meta_image.trim()
     ? frontmatter.meta_image
     : `/og-meta-images/${slug}.png`
-  const htmlContent = marked(content)
+  const htmlContent = renderMarkdown(content)
   const topicSlug = normalizeTopicSlug(frontmatter.topic)
   const topic = getTopics().find((candidate) => candidate.slug === topicSlug)
 

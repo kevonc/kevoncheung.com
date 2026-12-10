@@ -6,7 +6,7 @@ import Link from 'next/link'
 import fs from 'fs'
 import path from 'path'
 import matter from 'gray-matter'
-import { marked } from 'marked'
+import { renderMarkdown } from '../lib/marks'
 import { getPosts, getTopics } from '../lib/articles'
 
 export default function Home({ posts, topics, projects, homeContent, homeTitle }) {
@@ -140,7 +140,7 @@ export async function getStaticProps() {
   // Get home content
   const homeFile = fs.readFileSync(path.join('content', 'home.md'), 'utf-8')
   const { data: homeMatter, content: homeContent } = matter(homeFile)
-  const htmlContent = marked(homeContent)
+  const htmlContent = renderMarkdown(homeContent)
 
   // Get projects
   const projectsFile = fs.readFileSync(path.join('content', 'projects', '_projects.md'), 'utf-8')
