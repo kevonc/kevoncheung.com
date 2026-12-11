@@ -1186,6 +1186,7 @@ summary {
 .course-library {
   display: grid;
   gap: 1.25rem;
+  container-type: inline-size;
 }
 
 .course-card {
@@ -1198,8 +1199,43 @@ summary {
   text-decoration: none;
 }
 
+.course-card-media {
+  position: relative;
+  aspect-ratio: 1000 / 620;
+  background: #f3f4f6;
+}
+
+.course-card-media img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.course-card:hover .course-card-media img {
+  transform: scale(1.04);
+}
+
 .course-card-copy {
   padding: 1.15rem 1.25rem 1.25rem;
+}
+
+@container (min-width: 40rem) {
+  .course-card {
+    grid-template-columns: 19rem minmax(0, 1fr);
+  }
+
+  .course-card-media {
+    aspect-ratio: auto;
+  }
+
+  .course-card-copy {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
 }
 
 .course-card h2 {
@@ -1734,7 +1770,8 @@ summary {
 @media (prefers-reduced-motion: reduce) {
   .article-panel-link,
   .course-done-split-undo,
-  .course-nav-button-next {
+  .course-nav-button-next,
+  .course-card-media img {
     transition: none;
   }
 

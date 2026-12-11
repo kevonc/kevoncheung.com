@@ -34,6 +34,11 @@ function CourseDescription({ text }) {
 function CourseCard({ course }) {
   return (
     <Link href={`/courses/${course.slug}`} className="course-card">
+      {course.image && (
+        <div className="course-card-media">
+          <img src={course.image} alt="" />
+        </div>
+      )}
       <div className="course-card-copy">
         <h2>{course.title}</h2>
         <p><CourseDescription text={course.description} /></p>
