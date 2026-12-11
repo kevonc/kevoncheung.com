@@ -1,6 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg width="24px" height="24px" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg">
-    <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
-        <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" fill="currentColor" fill-rule="nonzero"></path>
-    </g>
+<svg width="24px" height="24px" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+  <path fill="#000" fill-rule="evenodd" d="M8 3C5.239 3 3 5.239 3 8L3 16C3 18.761 5.239 21 8 21L16 21C18.761 21 21 18.761 21 16L21 8C21 5.239 18.761 3 16 3zM15.247 6.956L16.967 6.956L13.209 11.251L17.63 17.096L14.168 17.096L11.457 13.551L8.355 17.096L6.634 17.096L10.653 12.502L6.412 6.956L9.962 6.956L12.412 10.196zM14.643 16.066L15.596 16.066L9.444 7.932L8.421 7.932z"/>
 </svg>

@@ -5,6 +5,11 @@ const socialLinks = [
     icon: '/images/social/instagram.svg',
   },
   {
+    href: 'https://x.com/MeetKevon',
+    label: 'X',
+    icon: '/images/social/x.svg',
+  },
+  {
     href: 'https://www.linkedin.com/in/kevoncheung/',
     label: 'LinkedIn',
     icon: '/images/social/linkedin.svg',
