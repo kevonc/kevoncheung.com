@@ -14,7 +14,7 @@ export default function Articles({ posts, topics }) {
       <div className="max-w-3xl mx-auto">
         <PageHero
           title="Articles"
-          intro="Lessons from building, teaching, marketing, and figuring out a meaningful life along the way."
+          intro="Reflecting and sharing as I figure out the meaningful parts of life."
         >
           <nav className="articles-topics" aria-label="Article categories">
             <span className="articles-topics-label">Browse topics</span>
