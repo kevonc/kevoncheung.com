@@ -2,20 +2,16 @@
 h1_title: Our Parenting Playbook
 page_title: Parenting Playbook
 meta_description: Guiding principles for raising Avery and Audrey with intention — from language learning and cultural awareness to managing feelings as a family.
-intro: Hey there! My wife, Lydia, and I are both educators at heart, so we spend a lot of time thinking about raising our two daughters, Avery (2021) and Audrey (2023).
+intro: My wife Lydia and I are both educators, so we spend a lot of time thinking about raising our two daughters - Avery (2021) & Audrey (2023).
 ---
 
-As a writer, I started jotting down parenting notes since Avery was born.
+I started jotting down parenting notes since Avery was born. Why?
 
-Why?
+Because I found it weird that startups have "Culture & Values" playbooks to align the whole company but then families don't do the same. 
 
-Because I found it weird that startups have "Culture & Values" playbooks to align the whole company but then families don't do the same. **Wouldn't it be awesome if our family can have something to guide our principles and actions?**
+> **Wouldn't it be awesome if our family can have something to guide our principles and actions?**
 
-This was how Kevon's and Lydia's Parenting Playbook was born. With just one line at first.
-
-I'm adding and revising this playbook as we go.
-
-I hope this playbook helps parents like you!
+This was how Kevon's and Lydia's Parenting Playbook was born, with just one line at the very beginning. I hope this playbook helps parents like you!
 
 If you start to write your parenting playbook, please let me know at [kevon.cheung@gmail.com](mailto:kevon.cheung@gmail.com)!
 
@@ -75,3 +71,10 @@ If you start to write your parenting playbook, please let me know at [kevon.cheu
 - Don't freak out, take a deep breath
 - Everything is a learning opportunity
 - Carry the water
+
+## Things I Want Them To Know
+
+- **Never miss twice:** once you let yourself off the hook for a 2nd time, the habit is gone
+- **No one is coming to save you:** you own your life, complaining and waiting won't change it
+- **Say YES to things that are hard:** everything is hard, hard makes you better
+- **Don't try to be happy all the time:** that's not the goal of life
