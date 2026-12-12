@@ -89,7 +89,7 @@ export default function SubscribeBox({ className = '' }) {
             Words by Kevon Cheung
           </p>
         </div>
-        <h2>Subscribe to hear from me</h2>
+        <h2>Join 3,000+ readers to hear from me</h2>
         <p className="subscribe-copy">You'll get my <em>latest ideas and learnings</em> directly in your inbox.</p>
         {subscribeStatus === 'success' ? (
           <p className="subscribe-message" role="status">{subscribeMessage}</p>
